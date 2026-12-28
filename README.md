@@ -25,3 +25,13 @@
 </a>
 
 </details>
+
+---
+
+### Peiheng Li (Yuki) · Columbia University
+
+I give AI agents eyes, ears, hands, and everything — and build open-source developer tools and interactive projects.
+
+- **Homepage:** [dogeheng.github.io](https://dogeheng.github.io/) · [Profile](https://dogeheng.github.io/profile.html)
+- **LinkedIn:** [linkedin.com/in/peihengli](https://www.linkedin.com/in/peihengli/)
+- **Featured Projects:** [dsh-omni](https://github.com/dogeheng/dsh-omni) · [local-splatoon](https://github.com/dogeheng/local-splatoon) · [MCP-server-controller](https://github.com/dogeheng/MCP-server-controller) · [Vocal-inputer](https://github.com/dogeheng/Vocal-inputer)
